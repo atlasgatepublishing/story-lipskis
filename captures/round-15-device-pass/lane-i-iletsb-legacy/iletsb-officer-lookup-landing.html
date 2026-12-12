@@ -1,0 +1,528 @@
+
+
+<!doctype html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang=""> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8" lang=""> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9" lang=""> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang="en">
+<!--<![endif]-->
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>ILETSB - Officer Lookup</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel='shortcut icon' href="/images/favicon.ico" type="image/x-icon">
+    <link rel='icon' href="/images/favicon.ico" type='image/x-icon'>
+
+
+
+    <link rel="stylesheet" href="/css/jquery-ui.min.css">
+    <link rel="stylesheet" href="/css/jquery-ui.theme.min.css">
+    <!--<link rel="stylesheet" href="//code.jquery.com/ui/1.11.4/themes/start/jquery-ui.css">-->
+    <link rel="stylesheet" href="/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/css/bootstrap-theme.min.css">
+    <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/animate.css/3.4.0/animate.min.css">
+    <link rel="stylesheet" href="/css/main.css?v=1">
+
+
+
+    <script src="https://ajax.aspnetcdn.com/ajax/jQuery/jquery-2.1.1.min.js"></script>
+    <script src="https://ajax.aspnetcdn.com/ajax/jquery.validate/1.13.1/jquery.validate.min.js"></script>
+    <script src="https://ajax.aspnetcdn.com/ajax/mvc/5.1/jquery.validate.unobtrusive.min.js"></script>
+    <script src="/js/vendor/modernizr-2.8.3-respond-1.4.2.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+    <script src="https://assets.adobedtm.com/c318d2739692/96e37aff7009/launch-4ef36d3c8aed.min.js" async></script>
+    <script type="text/javascript" src="https://cdn.weglot.us/weglot.min.js"></script>
+    <script>
+        Weglot.initialize({
+            api_key: 'wg_10d735365d24cae9a8dc3c05ba9a36e47'
+        });
+    </script>
+    <script>
+        (function () {
+            function setSharedLangCookie(lang) {
+                document.cookie = 'preferred_lang=' + lang +
+                    '; domain=.domain.com; path=/; max-age=31536000; SameSite=Lax';
+            }
+
+            function attachWeglotListeners() {
+                if (!window.Weglot || typeof Weglot.on !== 'function') {
+                    setTimeout(attachWeglotListeners, 50);
+                    return;
+                }
+
+                Weglot.on('initialized', function () {
+                    setSharedLangCookie(Weglot.getCurrentLang());
+                });
+
+                Weglot.on('languageChanged', function (newLang) {
+                    setSharedLangCookie(newLang);
+                });
+            }
+
+            attachWeglotListeners();
+        })();
+    </script>
+</head>
+
+<body>
+    <!--[if lt IE 8]>
+            <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</p>
+        <![endif]-->
+    <nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">
+        <div class="container">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href="/"><img src="/images/iletsb_logo.png" alt="ILETSB Logo" /></a>
+            </div>
+            <div id="navbar" class="navbar-collapse collapse">
+                <!--<form class="navbar-form navbar-right" role="form">
+                  <div class="form-group">
+                    <input type="text" placeholder="Email" class="form-control">
+                  </div>
+                  <div class="form-group">
+                    <input type="password" placeholder="Password" class="form-control">
+                  </div>
+                  <button type="submit" class="btn btn-success">Sign in</button>
+                </form>-->
+
+
+<ul class="nav navbar-nav navbar-right">
+    
+            <li class="dropdown">
+                    <a href="/about/" class="dropdown-toggle" data-toggle="dropdown">About<b class="caret"></b></a>
+    <ul class="dropdown-menu multi-level" data-dropdown-in="flipInX" data-dropdown-out="flipOutX">
+            <li>
+                <a href="/about/agency-information/">Agency Information</a>
+
+                
+            </li>
+            <li>
+                <a href="/about/board-meetings/">Board Meetings</a>
+
+                
+            </li>
+            <li>
+                <a href="/about/board-members/">Board Members</a>
+
+                
+            </li>
+            <li>
+                <a href="/about/contact-us/">Contact Us</a>
+
+                
+            </li>
+            <li>
+                <a href="/about/iletsb-employment-opportunities/">ILETSB Employment Opportunities</a>
+
+                
+            </li>
+    </ul>
+            </li>
+            <li class="dropdown">
+                    <a href="/news/" class="dropdown-toggle" data-toggle="dropdown">News<b class="caret"></b></a>
+    <ul class="dropdown-menu multi-level" data-dropdown-in="flipInX" data-dropdown-out="flipOutX">
+            <li>
+                <a href="/news/news-important-information/">News &amp; Important Information</a>
+
+                
+            </li>
+    </ul>
+            </li>
+            <li class="dropdown">
+                    <a href="/training/" class="dropdown-toggle" data-toggle="dropdown">Training<b class="caret"></b></a>
+    <ul class="dropdown-menu multi-level" data-dropdown-in="flipInX" data-dropdown-out="flipOutX">
+            <li>
+                <a href="/training/crisis-intervention-team-cit/">Crisis Intervention Team (CIT)</a>
+
+                
+            </li>
+            <li>
+                <a href="/training/academy-dates/">Academy Dates</a>
+
+                
+            </li>
+            <li>
+                <a href="/training/directory-of-training-organizations/">Directory of Training Organizations</a>
+
+                
+            </li>
+            <li>
+                <a href="/training/iletsb-executive-institute/">ILETSB Executive Institute</a>
+
+                
+            </li>
+            <li>
+                <a href="/training/canine-program/">Canine Program</a>
+
+                
+            </li>
+            <li>
+                <a href="/training/school-resource-officer/">School Resource Officer</a>
+
+                
+            </li>
+            <li>
+                <a href="/training/law-for-police-for-waivers/">Law for Police (for waivers)</a>
+
+                
+            </li>
+            <li>
+                <a href="/training/mobile-team-units-mtus/">Mobile Team Units (MTUs)</a>
+
+                
+            </li>
+            <li>
+                <a href="/training/out-of-state-trained-reciprocity-process/">Out-of-State Trained Reciprocity Process</a>
+
+                
+            </li>
+            <li>
+                <a href="/training/part-time/">Part-Time</a>
+
+                
+            </li>
+            <li>
+                <a href="/training/lhi-continuing-education-courses/">LHI Continuing Education Courses</a>
+
+                
+            </li>
+            <li>
+                <a href="/training/sro-continuing-education-courses/">SRO Continuing Education Courses</a>
+
+                
+            </li>
+    </ul>
+            </li>
+            <li class="dropdown">
+                    <a href="/resources/" class="dropdown-toggle" data-toggle="dropdown">Resources<b class="caret"></b></a>
+    <ul class="dropdown-menu multi-level" data-dropdown-in="flipInX" data-dropdown-out="flipOutX">
+            <li>
+                <a href="/resources/foia-information/">FOIA Information</a>
+
+                
+            </li>
+            <li>
+                <a href="/resources/make-an-allegation/">Make an Allegation</a>
+
+                
+            </li>
+            <li>
+                <a href="/resources/forms-information/">Forms &amp; Information</a>
+
+                
+            </li>
+            <li>
+                <a href="/resources/ledi-information/">LEDI Information</a>
+
+                
+            </li>
+            <li>
+                <a href="/resources/statutes-rules/">Statutes &amp; Rules</a>
+
+                
+            </li>
+            <li>
+                <a href="/resources/model-policies-and-guidelines/">Model Policies and Guidelines</a>
+
+                
+            </li>
+            <li>
+                <a href="/resources/ptb-id-lookup/">PTB ID Lookup</a>
+
+                
+            </li>
+            <li>
+                <a href="/resources/reports/">Reports</a>
+
+                
+            </li>
+            <li>
+                <a href="/resources/decertification/">Decertification</a>
+
+                
+            </li>
+            <li>
+                <a href="/resources/officer-lookup/">Officer Lookup</a>
+
+                
+            </li>
+            <li>
+                <a href="/resources/grant-information/">Grant Information</a>
+
+                
+            </li>
+            <li>
+                <a href="/resources/law-enforcement-employment-opportunities/">Law Enforcement Employment Opportunities</a>
+
+                
+            </li>
+    </ul>
+            </li>
+            <li class="dropdown">
+                    <a href="/hearings/" class="dropdown-toggle" data-toggle="dropdown">Hearings<b class="caret"></b></a>
+    <ul class="dropdown-menu multi-level" data-dropdown-in="flipInX" data-dropdown-out="flipOutX">
+            <li>
+                <a href="/hearings/panel-members/">Panel Members</a>
+
+                
+            </li>
+            <li>
+                <a href="/hearings/hearingsmeetings/">Hearings/Meetings</a>
+
+                
+            </li>
+            <li>
+                <a href="/hearings/hearing-process/">Hearing Process</a>
+
+                
+            </li>
+            <li>
+                <a href="/hearings/filing-portal/">Filing Portal</a>
+
+                
+            </li>
+            <li>
+                <a href="/hearings/final-decisions/">Final Decisions</a>
+
+                
+            </li>
+    </ul>
+            </li>
+    <li>
+        <a href="/resources/officer-lookup/">Officer Lookup</a>
+    </li>
+</ul>
+
+
+
+
+
+            </div>
+            <!--/.navbar-collapse -->
+        </div>
+    </nav>
+
+    <div class="director-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-xs-12">
+                    <span class="director-gov" role="region" aria-label="director-gov">Keith Calloway, Executive Director | JB Pritzker, Governor</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="top-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <span id="page-header-text" role="region" aria-label="page-header">
+                        <strong>
+
+Officer Lookup
+                        </strong>
+
+                    </span>
+
+                    <div style="float: right" id="tfheader">
+                        
+                        <a href="/resources/search" class="glyphicon glyphicon-search white" aria-label="Search Icon"></a>
+                        
+
+                        
+
+                        
+                        
+                    </div>
+                </div>
+
+
+            </div>
+
+        </div>
+    </div>
+    
+
+    <!-- Page Content -->
+    <main>
+        
+
+<div class="pageContent">
+	
+<script type="text/javascript" src="/scripts/iframeResizer.min.js"></script>
+
+	
+<div class="container">
+    <div class="row">
+        <div class="col-xs-12">
+            
+        </div>
+    </div>
+	<div class="row">
+		<div class="col-xs-12">
+			<iframe title="Officer Lookup" src="https://beta.ptb.illinois.gov/ptbid-lookup/home/publicportal" frameborder="0" scrolling="no"></iframe>
+            <script>iFrameResize({log:true})</script>
+		</div>
+	</div>
+</div>
+
+
+</div>
+    </main>
+
+
+    <!-- /Page Content -->
+    <!-- Footer -->
+    <footer class="footer-distributed">
+
+        <div class="footer-left">
+
+
+
+
+            <div class="footer-resources">
+
+                <ul>
+                        <li>
+                            <a href="/resources/foia-information/">FOIA Information</a>
+                        </li>
+                        <li>
+                            <a href="/resources/make-an-allegation/">Make an Allegation</a>
+                        </li>
+                        <li>
+                            <a href="/resources/forms-information/">Forms &amp; Information</a>
+                        </li>
+                        <li>
+                            <a href="/resources/ledi-information/">LEDI Information</a>
+                        </li>
+                        <li>
+                            <a href="/resources/statutes-rules/">Statutes &amp; Rules</a>
+                        </li>
+                        <li>
+                            <a href="/resources/model-policies-and-guidelines/">Model Policies and Guidelines</a>
+                        </li>
+                        <li>
+                            <a href="/resources/ptb-id-lookup/">PTB ID Lookup</a>
+                        </li>
+                        <li>
+                            <a href="/resources/reports/">Reports</a>
+                        </li>
+                        <li>
+                            <a href="/resources/decertification/">Decertification</a>
+                        </li>
+                        <li>
+                            <a href="/resources/officer-lookup/">Officer Lookup</a>
+                        </li>
+                        <li>
+                            <a href="/resources/grant-information/">Grant Information</a>
+                        </li>
+                        <li>
+                            <a href="/resources/law-enforcement-employment-opportunities/">Law Enforcement Employment Opportunities</a>
+                        </li>
+
+                </ul>
+            </div>
+
+
+        </div>
+
+        <div class="footer-center">
+
+            <div>
+                <i class="fa fa-map-marker"></i>
+                <p><span>500 South 9th Street</span><span>Springfield, IL 62701</span></p>
+            </div>
+
+            <div>
+                <i class="fa fa-phone"></i>
+                <p><span>(217) 782-4540</span><span></span></p>
+            </div>
+            <div>
+                <i class="fa fa-fax"></i>
+                <p><span>(217) 524-5350</span><span></span></p>
+            </div>
+            <div>
+                <i class="fa fa-tty"></i>
+                <p><span>TTY/NEXTALK : (866) 740-3933</span><span></span></p>
+            </div>
+            <div>
+                <i class="fa fa-at"></i>
+                <p><span><a href="/about/contact-us/">Email Directory</a></span></p>
+            </div>
+
+
+        </div>
+
+        <div class="footer-right">
+
+            <p class="footer-company-about">
+                <span>"A Trained Officer is an Effective Officer"</span>
+            </p>
+
+            <div class="footer-icons">
+
+                <a href="https://www.facebook.com/Illinois-Law-Enforcement-Training-and-Standards-Board-Police-Training-Board-123506951018874/" aria-label="Facebook Icon"><i class="fa fa-facebook"></i></a>
+                
+
+
+            </div>
+
+
+        </div>
+        <p class="footer-company-name">
+            &copy;
+            <script>
+                document.write(new Date().getFullYear())
+            </script> Illinois Law Enforcement Training and Standards Board <br /> <a href="/about/privacy-statement/" class="privacy-statement">Privacy Information</a>
+        </p>
+
+
+    </footer>
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+    <script type="text/javascript" src="/scripts/jquery.maphilight.min.js"></script>
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+    
+    <script>
+        window.jQuery || document.write('<script src="/js/vendor/jquery-1.11.2.min.js"><\/script>')
+    </script>
+
+
+    <script src="/scripts/jquery-ui-1.11.4.min.js"></script>
+    <script src="https://ajax.aspnetcdn.com/ajax/jquery.validate/1.13.1/jquery.validate.min.js"></script>
+    <script src="https://ajax.aspnetcdn.com/ajax/mvc/5.2.3/jquery.validate.unobtrusive.min.js"></script>
+
+
+    <script src="/js/vendor/bootstrap.min.js"></script>
+
+    <script src="/js/main.js"></script>
+    <script async src=https://siteimproveanalytics.com/js/siteanalyze_6284073.js></script>
+
+
+    <!-- Google Analytics: change UA-XXXXX-X to be your site's ID. -->
+    <script>
+        (function (i, s, o, g, r, a, m) {
+            i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
+                (i[r].q = i[r].q || []).push(arguments)
+            }, i[r].l = 1 * new Date(); a = s.createElement(o),
+                m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
+        })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+    ga('create', 'UA-82206669-1', 'auto');
+    ga('send', 'pageview');
+    </script>
+
+</body>
+
+</html>

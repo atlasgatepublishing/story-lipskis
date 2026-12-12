@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Officer Lookup</title>
+    <link href="/PTBID-Lookup/Content/bootstrap.css" rel="stylesheet"/>
+<link href="/PTBID-Lookup/Content/site.css" rel="stylesheet"/>
+
+    <script src="/PTBID-Lookup/Scripts/modernizr-2.8.3.js"></script>
+
+
+    <style>
+        .weglot-container {
+            display: none !important;
+        }
+    </style>
+
+    <script type="text/javascript" src="https://cdn.weglot.us/weglot.min.js"></script>
+    <script>
+    Weglot.initialize({
+        api_key: 'wg_10d735365d24cae9a8dc3c05ba9a36e47'
+    });
+    </script>
+    <script>
+    (function () {
+        function getCookie(name) {
+            const match = document.cookie.match(new RegExp('(^| )' + name + '=([^;]+)'));
+            return match ? match[2] : null;
+        }
+
+        function applySharedLang() {
+            if (!window.Weglot || typeof Weglot.on !== 'function') {
+                setTimeout(applySharedLang, 50);
+                return;
+            }
+
+            const lang = getCookie('preferred_lang');
+
+            Weglot.on('initialized', function () {
+                if (lang && lang !== Weglot.getCurrentLang()) {
+                    Weglot.switchTo(lang);
+                }
+            });
+        }
+
+        applySharedLang();
+    })();
+    </script>
+</head>
+<body>
+    <div class="container body-content">
+        
+
+
+<div class="row">
+    <div class="col" style="margin: 0 auto;">
+<form action="/PTBID-Lookup/home/publicportal" class="row row-cols-lg-auto g-3 align-items-center" method="get">            <div class="col-auto">
+                <label for="LastName" class="col-form-label fw-bold">Last Name:</label>
+            </div>
+            <div class="col-auto">
+                <input class="form-control" id="LastName" name="LastName" type="text" value="" />
+            </div>
+            <div class="col-auto">
+                <label for="FirstName" class="col-form-label fw-bold">First Name:</label>
+            </div>
+            <div class="col-auto">
+                <input class="form-control" id="FirstName" name="FirstName" type="text" value="" />
+            </div>
+            <div class="col-auto">
+                <button type="submit" class="btn btn-primary">Filter</button>
+            </div>
+</form>    </div>
+</div>
+
+<div class="table-responsive mt-3">
+    <table class="table">
+        <thead>
+            <tr>
+                <th></th>
+                <th><center>PTB ID:</center></th>
+                <th><center>First Name</center></th>
+                <th><center>Middle Name</center></th>
+                <th><center>Last Name</center></th>
+            </tr>
+        </thead>
+        <tbody>
+        </tbody>
+    </table>
+</div>
+
+
+        <hr />
+    </div>
+
+    <script src="/PTBID-Lookup/Scripts/jquery-3.7.0.js"></script>
+
+    <script src="/PTBID-Lookup/Scripts/bootstrap.js"></script>
+
+    
+    <script src="/PTBID-Lookup/Scripts/iframeResizer.contentWindow.min.js"></script>
+
+
+</body>
+</html>
