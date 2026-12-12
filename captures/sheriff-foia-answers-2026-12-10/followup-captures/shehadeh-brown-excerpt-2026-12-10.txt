@@ -1,0 +1,8 @@
+CAPTURE RECORD
+Document: Shehadeh v. Sangamon County Sheriff, 2023 IL App (4th) 220455-U, Order filed January 18, 2023 (Rule 23 order, Fourth District, appeal from Sangamon County circuit court No. 21MR1626).
+URL: https://illinoisfoia.org/case-text/2023%20IL%20App%20(4th)%20220455-U.txt
+Captured: December 10, 2026 (page crawled 20:16 UTC). Excerpt below is paragraph 7 and the part of paragraph 2 it rests on, copied verbatim.
+
+From paragraph 2: "In December 2021, plaintiff, Jamal Shehadeh, an inmate at the Christian County jail, pro se filed a complaint for declaratory judgment and injunctive relief against defendant, the Sangamon County Sheriff (Sheriff), pursuant to the Freedom of Information Act (FOIA)... In March 2022, the Sheriff filed a motion for summary judgment, which the trial court granted..."
+
+Paragraph 7, verbatim: "In March 2022, the Sheriff filed a motion for summary judgment, arguing that (1) because Shehadeh was a prisoner who was requesting law enforcement records, the responsive records were exempt from disclosure under section 7(1)(e-10) and (2) the Sheriff did not waive that exemption by failing to claim the exemption in its initial response to the FOIA request. Attached to the motion was the affidavit of Stephanie Brown, the FOIA officer for the Sheriff. Brown averred that when she reviewed Shehadeh's request, she determined the responsive records were exempt from disclosure under section 7(1)(e) of the FOIA because the requester was an inmate for law enforcement records, but she inadvertently checked the wrong box on the FOIA response form."

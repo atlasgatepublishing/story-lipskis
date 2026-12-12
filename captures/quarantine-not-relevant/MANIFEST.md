@@ -1,0 +1,13 @@
+# QUARANTINE MANIFEST: NOT RELEVANT
+
+Built December 10, 2026, at the closing of Round 14, from the quarantine fragments filed by Lane I (audit groups 1 to 3) and Lane J (audit groups 4 to 7). Five files sit in this folder. Each was graded not relevant under the standing relevance standard: anything even a little relevant is kept and labeled; not relevant at all is never filed in the evidence folders. These files were MOVED here, not deleted. Nothing was deleted. They stay held for Terry's one look and word; the archived repository copies are untouched by this move.
+
+| # | File in this folder | Origin | Graded by | Why not relevant |
+|---|---|---|---|---|
+| 1 | g3-02-inp-history.txt | Round 4, Lane AD (newspaper archaeology), evidence/02-inp-history.txt; register Group 3 row 59 | Lane I | Generic institutional history of the Illinois Newspaper Project (began 1987, United States Newspaper Program). No bearing on the victim, the night, the scene, any person in the paper, any responding agency, any tip, or the investigation record. |
+| 2 | g3-19-gaebler-rochester-times.txt | Round 4, Lane AD, evidence/19-gaebler-rochester-times.txt; register Group 3 row 76 | Lane I | Advertising rates and circulation data for a weekly paper, taken from a commercial directory. No bearing on the case. |
+| 3 | g3-23-vanderbilt-tv-news-archive-scope.txt | Round 4, Lane AD, evidence/23-vanderbilt-tv-news-archive-scope.txt; register Group 3 row 80 | Lane I | Scope description of a national television news archive. Generic reference material relied on only to show local news sits outside it; no bearing on the case record itself. |
+| 4 | g3-24-wics-reference.txt | Round 4, Lane AD, evidence/24-wics-reference.txt; register Group 3 row 81 | Lane I | Generic television station reference facts. No bearing on the victim, the night, the scene, any person in the paper, any responding agency, any tip, or the investigation record. |
+| 5 | g7-02-wetmercra-reel-false-positive-capture-2026-12-09.txt | Round 12, Lane CH (other indexes), evidence/02-wetmercra-reel-false-positive-capture-2026-12-09.txt; register Group 7 row 26 | Lane J | The register row itself records the Wetmercra reel hit as a ruled out false positive, logged only so it is not chased again. It bears on neither the victim, the night, the scene, any person in the paper, any agency, nor any tip. |
+
+Sources: lane-i-audit-groups1-3/quarantine-fragment.tsv (items 1 to 4) and lane-j-audit-groups4-7/quarantine-fragment.tsv (item 5), both in round-14-new-evidence/. All four Group 3 items also sit on the register's live browser wall; Lane I's instruction stands: no device pass time should be spent on them.
